@@ -1,5 +1,11 @@
-AnkiFlash 1.0.0
+AnkiFlash 1.0.1
 
-The first release. Spaced-repetition flashcards with the FSRS memory model, full Anki deck import and export (.apkg and .colpkg, with scheduling, history and media), image occlusion, maths and chemistry, scan to cards, powerful browsing and statistics, encrypted sync with no account, three home-screen widgets, smart reminders and ten starter decks. No adverts, no tracking. Needs Android 10 or later.
+- Fixed the Decks widget, which couldn't load on some home screens.
+- Look up in the card editor now finds your dictionary and translate apps on Android 11 and later.
+- Backups kept in your sync folder can now be restored on any phone with your passphrase, from Settings, Backups.
+- Sync puts itself right if the file in your folder was cut short, works with more storage apps, and is quicker with lots of pictures.
+- Deleting a deck now also removes its cards from custom study sessions, and exporting a filtered deck keeps cards in their own decks.
+- Text boxes stay above the keyboard in deck options, custom study and type-in cards.
+- Smaller fixes and polish.
 
 Download from https://torusapps.com/ankiflash/ or below.
