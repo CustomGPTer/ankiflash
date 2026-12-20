@@ -1,11 +1,12 @@
-AnkiFlash 1.0.1
+AnkiFlash 1.0.2
 
-- Fixed the Decks widget, which couldn't load on some home screens.
-- Look up in the card editor now finds your dictionary and translate apps on Android 11 and later.
-- Backups kept in your sync folder can now be restored on any phone with your passphrase, from Settings, Backups.
-- Sync puts itself right if the file in your folder was cut short, works with more storage apps, and is quicker with lots of pictures.
-- Deleting a deck now also removes its cards from custom study sessions, and exporting a filtered deck keeps cards in their own decks.
-- Text boxes stay above the keyboard in deck options, custom study and type-in cards.
+- Every play button on a card now plays its own sound.
+- Searches with wildcards work: deck:Span*, note:Basic*, front:h_la. New searches: edited:7 and introduced:7.
+- New in Browse: Reposition new cards, to choose the order you learn them in.
+- Cloze cards understand {{c1,2::...}} and card templates understand {{#c1}}, just like Anki.
+- Moving a card out of a custom study deck, or setting its due date, keeps its real schedule.
+- Undo after a leech now removes the leech tag it added.
+- The card editor asks before throwing away changes you haven't saved.
 - Smaller fixes and polish.
 
 Download from https://torusapps.com/ankiflash/ or below.
